@@ -4,3 +4,5 @@ Página de inicio con una intro animada estilo "splash": bloques de píxeles que
 
 Sin dependencias: abre `index.html` o visita la web en GitHub Pages.
 
+
+Tipografía: [Righteous](https://fonts.google.com/specimen/Righteous) de Astigmatic, licencia SIL Open Font License (`fonts/OFL.txt`).
